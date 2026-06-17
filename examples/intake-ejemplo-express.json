@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "decision_id": "AD-0002",
+    "titulo": "Script interno para exportar reportes a CSV",
+    "fecha": "2026-06-16",
+    "autor": "Adriel",
+    "estado": "intake"
+  },
+
+  "objetivo": "Automatizar la exportación semanal de un reporte que hoy se hace a mano",
+  "tipo_proyecto": "greenfield",
+
+  "equipo": {
+    "tamano": "solo",
+    "experiencia": "senior",
+    "dedicacion": "fragmentado"
+  },
+
+  "escala_esperada": "plano",
+  "urgencia": "holgado",
+  "alcance_organizacional": "un_equipo",
+
+  "riesgo": {
+    "reversibilidad": "reversible",
+    "coste_de_error": "bajo",
+    "horizonte_vida": "corto_1_2",
+    "incertidumbre": "baja"
+  },
+
+  "restricciones": [],
+  "integraciones": ["base de datos interna"],
+  "no_negociables": [],
+
+  "control_profundidad": {
+    "modo": "auto",
+    "modo_calculado": null,
+    "stakes_score": null,
+    "desglose_score": {},
+    "fases_forzadas": [],
+    "fases_omitidas": [],
+    "justificacion_override": ""
+  }
+}

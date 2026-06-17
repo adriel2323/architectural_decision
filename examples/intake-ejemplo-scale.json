@@ -1,0 +1,48 @@
+{
+  "meta": {
+    "decision_id": "AD-0001",
+    "titulo": "Plataforma de pagos para marketplace regional",
+    "fecha": "2026-06-16",
+    "autor": "Adriel",
+    "estado": "intake"
+  },
+
+  "objetivo": "Procesar pagos y splits a vendedores en un marketplace multi-país",
+  "tipo_proyecto": "greenfield",
+
+  "equipo": {
+    "tamano": "grande_5+",
+    "experiencia": "mixto",
+    "dedicacion": "compartido"
+  },
+
+  "escala_esperada": "10x+",
+  "urgencia": "ajustado",
+  "alcance_organizacional": "pocos_2_3",
+
+  "riesgo": {
+    "reversibilidad": "irreversible",
+    "coste_de_error": "critico",
+    "horizonte_vida": "largo_3+",
+    "incertidumbre": "media"
+  },
+
+  "servicios_propios": {
+    "obligatorios": ["payments-core"],
+    "en_flujo": []
+  },
+
+  "restricciones": ["cloud AWS obligatorio", "equipo conoce Node y Postgres"],
+  "integraciones": ["Stripe", "ERP contable externo", "antifraude tercero"],
+  "no_negociables": ["datos de tarjetas nunca en nuestros servidores", "auditable (PCI-DSS)"],
+
+  "control_profundidad": {
+    "modo": "auto",
+    "modo_calculado": null,
+    "stakes_score": null,
+    "desglose_score": {},
+    "fases_forzadas": [],
+    "fases_omitidas": [],
+    "justificacion_override": ""
+  }
+}

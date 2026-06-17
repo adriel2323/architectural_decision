@@ -1,0 +1,51 @@
+{
+  "$schema": "./docs/intake.schema.md",
+  "_como_completar": "Elegí UNA opción de cada lista (las opciones válidas están en docs/intake.schema.md). Solo 'objetivo' y las 3 listas del final son texto, y esas son opcionales. El detalle fino (requerimientos, KPIs, presupuesto) NO va acá: lo saca el analyst en la fase de descubrimiento. Esto se llena en ~5 minutos.",
+
+  "meta": {
+    "decision_id": "AD-0001",
+    "titulo": "",
+    "fecha": "2026-06-16",
+    "autor": "",
+    "estado": "intake"
+  },
+
+  "objetivo": "",
+  "tipo_proyecto": "",
+
+  "equipo": {
+    "tamano": "",
+    "experiencia": "",
+    "dedicacion": ""
+  },
+
+  "escala_esperada": "",
+  "urgencia": "",
+  "alcance_organizacional": "",
+
+  "riesgo": {
+    "reversibilidad": "",
+    "coste_de_error": "",
+    "horizonte_vida": "",
+    "incertidumbre": ""
+  },
+
+  "servicios_propios": {
+    "obligatorios": [],
+    "en_flujo": []
+  },
+
+  "restricciones": [],
+  "integraciones": [],
+  "no_negociables": [],
+
+  "control_profundidad": {
+    "modo": "auto",
+    "modo_calculado": null,
+    "stakes_score": null,
+    "desglose_score": {},
+    "fases_forzadas": [],
+    "fases_omitidas": [],
+    "justificacion_override": ""
+  }
+}
